@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #dcdcdc;
+    margin: 0;
+}
+
+.box {
+    width: 500px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #bbb;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    border: 1px solid #aaa;
+}
+
+button {
+    margin-top: 5px;
+    padding: 6px 10px;
+    background: #666;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #444;
+}
+
+.note {
+    background: #eeeeee;
+    margin-top: 5px;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
